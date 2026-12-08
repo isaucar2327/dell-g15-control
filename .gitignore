@@ -1,0 +1,36 @@
+# Build outputs & release packages
+bin/
+obj/
+dist/
+out/
+publish/
+payload/
+*.pdb
+*.zip
+
+# IDE & user-specific files
+.vs/
+.vscode/
+.idea/
+graphify-out/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# Test & coverage artifacts
+TestResults/
+coverage/
+*.trx
+
+# Logs & local runtime/user settings
+*.log
+logs/
+settings.json
+ui-prefs.json
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
